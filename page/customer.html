@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Data Customer</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
+
+  <style>
+    table,
+    th,
+    td {
+      border: 1px solid #ccc;
+    }
+  </style>
+</head>
+
+<body class="p-3">
+
+  <div style="background:#fff; border-radius:8px; box-shadow:0 2px 6px rgba(0,0,0,0.1); overflow:hidden; font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif; background-color: #e4ecfc;">
+    <!-- Header Judul + Tombol -->
+    <div class="d-flex justify-content-between align-items-center"
+      style=" color:#081a5b; padding:12px; font-weight: bold;">
+      <h4 class="m-0">DATA CUSTOMER</h4>
+      <button class="btn fw-bold" onclick="openCustomerAddForm()" data-bs-toggle="modal" data-bs-target="#customerModal"
+        style="background-color: #6282c4; color: white;">
+        + Tambah Customer
+      </button>
+    </div>
+
+    <!-- Data Customer -->
+    <table style="width:100%; border-collapse:collapse; font-family:sans-serif; font-size:14px;">
+      <thead style="background:#6282c4; color:#333;">
+        <tr>
+          <th style="padding:10px; color: white; text-align: center;">No</th>
+          <th style="padding:10px; color: white; text-align: center;">Nama</th>
+          <th style="padding:10px; color: white; text-align: center;">Alamat</th>
+          <th style="padding:10px; color: white; text-align: center;">Nomor Telepon</th>
+          <th style="padding:10px; color: white; text-align: center;">Email</th>
+          <th style="padding:10px; color: white; text-align: center;">Edit</th>
+          <th style="padding:10px; color: white; text-align: center;">Delete</th>
+        </tr>
+      </thead>
+      <tbody id="customer_table"></tbody>
+    </table>
+  </div>
+
+
+  <!-- Form Modal -->
+  <div class="modal fade" id="customerModal" tabindex="-1">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <form id="customer_form">
+          <div class="modal-header">
+            <h5 class="modal-title" id="customer_modalTitle">Tambah Customer</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+          </div>
+          <div class="modal-body">
+            <input type="hidden" id="customer_editIndex">
+            <div class="mb-3">
+              <label class="form-label">Nama</label>
+              <input type="text" id="customer_nama" class="form-control" required>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Alamat</label>
+              <input type="text" id="customer_alamat" class="form-control" required>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Nomor Telepon</label>
+              <input type="text" id="customer_telp" class="form-control" required>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Email</label>
+              <input type="email" id="customer_email" class="form-control" required>
+            </div>
+          </div>
+          <div class="modal-footer">
+            <button type="submit" class="btn btn-success">Simpan</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../js/customer.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <style>
+        /* CSS */
+        .scroll-container {
+            display: flex;
+            gap: 1rem;
+            /* jarak antar item */
+            overflow-x: auto;
+            padding: 30px;
+            scroll-snap-type: x mandatory;
+            scroll-behavior: smooth;
+            background-color: #e4ecfc;
+        }
+
+        .scroll-item {
+            flex-shrink: 0;
+            scroll-snap-align: center;
+        }
+
+        .card {
+            width: 250px;
+            height: 250px;
+            background-color: #fff;
+            border-radius: 1rem;
+            /* rounded-4 */
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+            padding: 0.5rem;
+            transition: all 0.3s ease;
+        }
+
+        .card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 0.5rem;
+            /* rounded-3 */
+            transition: all 0.3s ease;
+        }
+
+        .card img:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Section About & Visi Misi -->
+    <div class="container mt-5">
+        <div class="row g-4">
+            <!-- About -->
+            <div class="col-md-6">
+                <div class="p-5 rounded-4 shadow-sm h-100" style="background:#e4ecfc; border:1px solid #000000;">
+                    <h3 class="fw-bold mb-3" style="color: rgb(38, 54, 103);">About GoShop</h3>
+                    <p class="fs-6" style="text-align: justify; color:#333;">
+                        GoShop adalah sistem manajemen pesanan online yang membantu pelanggan
+                        mendapatkan kebutuhan sehari-hari dengan mudah, cepat, dan aman.
+                        Kami menyediakan berbagai produk mulai dari sembako, makanan instan,
+                        hingga kebutuhan rumah tangga dengan harga terjangkau.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Visi & Misi -->
+            <div class="col-md-6">
+                <div class="p-5 rounded-4 shadow-sm h-100" style="background:#e4ecfc;  border:1px solid #060606;">
+                    <h3 class="fw-bold mb-3" style="color: rgb(38, 54, 103);">Visi & Misi</h3>
+                    <h5 class="fw-semibold text-dark">Visi:</h5>
+                    <p style="color:#333;">Menjadi platform belanja online terpercaya dan terdepan di Indonesia.</p>
+
+                    <h5 class="fw-semibold mt-3 text-dark">Misi:</h5>
+                    <ul style="color:#333;">
+                        <li>Memberikan produk berkualitas dengan harga bersaing.</li>
+                        <li>Mengutamakan kepuasan pelanggan dengan pelayanan terbaik.</li>
+                        <li>Mendukung UMKM lokal untuk memperluas jangkauan pasar.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Section Recommendation -->
+    <div class="container my-5">
+        <h1 class="mb-4 fw-bold text-center"
+            style="color: rgb(38, 54, 103); border-bottom: 2px solid #eaeaea; display: inline-block; padding-bottom: 8px;">
+            RECOMMENDATION
+        </h1>
+
+        <!-- HTML -->
+        <div class="scroll-container">
+            <!-- Foto 1 -->
+            <div class="scroll-item">
+                <div class="card">
+                    <img src="https://www.static-src.com/wcsstore/Indraprastha/images/catalog/full/catalog-image/MTA-25164832/sania_sania_selancar_beras_5kg__full00_827E2290-78BC-42C9-97E0-7D1209AC0E9D.jpg"
+                        alt="Beras Sania">
+                </div>
+            </div>
+
+            <!-- Foto 2 -->
+            <div class="scroll-item">
+                <div class="card">
+                    <img src="https://arti-assets.sgp1.cdn.digitaloceanspaces.com/renyswalayanku/products/d97d3c86-bed6-441d-9f83-a41b3712b8d5.jpg"
+                        alt="Minyak Goreng">
+                </div>
+            </div>
+
+            <!-- Foto 3 -->
+            <div class="scroll-item">
+                <div class="card">
+                    <img src="https://www.static-src.com/wcsstore/Indraprastha/images/catalog/full/catalog-image/MTA-21846462/gulaku_gulaku_gula_premium_1kg_pak_full01_fyai2vou.jpg"
+                        alt="Gula Gulaku">
+                </div>
+            </div>
+
+            <!-- Foto 4 -->
+            <div class="scroll-item">
+                <div class="card">
+                    <img src="https://yoline.co.id/media/products/ProductSegitigabirutepung1kgbeni.jpg"
+                        alt="Tepung Segitiga Biru">
+                </div>
+            </div>
+
+            <!-- Foto 5 -->
+            <div class="scroll-item">
+                <div class="card">
+                    <img src="https://image.astronauts.cloud/product-images/2024/5/GuidelineNewRecoveredRecoveredRecovered_af338418-458b-454c-b8e5-bb41eb75054f_900x900.png"
+                        alt="Susu Dancow">
+                </div>
+            </div>
+
+            <!-- Foto 6 -->
+            <div class="scroll-item">
+                <div class="card">
+                    <img src="https://www.static-src.com/wcsstore/Indraprastha/images/catalog/full/catalog-image/MTA-143071668/indomie_indomie_goreng_special_mie_instan_85_g_full03_l27r5qre.png"
+                        alt="Indomie Goreng">
+                </div>
+            </div>
+
+            <!-- Foto 7 -->
+            <div class="scroll-item">
+                <div class="card">
+                    <img src="https://www.static-src.com/wcsstore/Indraprastha/images/catalog/full/catalog-image/99/MTA-181090077/brd-129077_sedaap-mie-instan-mie-sedaap-mi-sedaap-5-pcs-banded-_full08-05c0be9c.jpg"
+                        alt="Mie Sedaap">
+                </div>
+            </div>
+
+            <!-- Foto 8 -->
+            <div class="scroll-item">
+                <div class="card">
+                    <img src="https://ik.imagekit.io/dcjlghyytp1/92fc2d43b77d866e2a49ad673613d657?tr=f-auto,w-360"
+                        alt="Sarden Kaleng">
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
